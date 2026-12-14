@@ -8,7 +8,7 @@ I build web applications with C#, ASP.NET Core and Angular. I’m especially int
 
 During my internship at ShellSquare Software, I helped migrate a .NET Framework project to ASP.NET Core to enable cross-platform support. My work also involved parsing WITSML data and mapping XML to C# models.
 
-At Skywalk Global, I develop and deliver software solutions aligned with management requirements, troubleshoot technical issues, and solve problems throughout the project lifecycle. This role is helping me build a broader understanding of Azure fundamentals, development, testing, deployment, development and production environments, infrastructure, deployment costs, technical documentation, and communication.
+At Skywalk Global, I develop and deliver software solutions aligned with management requirements, troubleshoot technical issues, and solve problems throughout the project lifecycle. This role is helping me build a broader understanding of Azure fundamentals, development, testing, deployment, development and production environments, infrastructure, deployment costs, technical documentation.
 
 ## Selected projects
 
