@@ -2,11 +2,13 @@
 
 **Software Engineer at Skywalk Global** · Trivandrum, India
 
-[Portfolio](https://amalahammedcj.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/amal-ahammed-33a60126)
+[Portfolio](https://amalahammedcj.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/amal-ahammed-33a60126) · [GitLab](https://gitlab.com/SeeJai)
 
 I build web applications with C#, ASP.NET Core and Angular. I’m especially interested in how teams move legacy systems to modern APIs while keeping existing data usable.
 
-At ShellSquare Software (Internship), I helped migrate a DotNet Framework Project to ASP.NET Core for cross platform support. My work also involved parsing WITSML data and mapping XML to C# models.
+During my internship at ShellSquare Software, I helped migrate a .NET Framework project to ASP.NET Core to enable cross-platform support. My work also involved parsing WITSML data and mapping XML to C# models.
+
+At Skywalk Global, I develop and deliver software solutions aligned with management requirements, troubleshoot technical issues, and solve problems throughout the project lifecycle. This role is helping me build a broader understanding of Azure fundamentals, development, testing, deployment, development and production environments, infrastructure, deployment costs, technical documentation, and communication.
 
 ## Selected projects
 
