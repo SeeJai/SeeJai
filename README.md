@@ -6,7 +6,7 @@
 
 I build web applications with C#, ASP.NET Core and Angular. I’m especially interested in how teams move legacy systems to modern APIs while keeping existing data usable.
 
-At ShellSquare Software, I helped migrate a WCF service to ASP.NET Core Web APIs. Part of my work involved parsing WITSML data and mapping XML to C# models.
+At ShellSquare Software (Internship), I helped migrate a DotNet Framework Project to ASP.NET Core for cross platform support. My work also involved parsing WITSML data and mapping XML to C# models.
 
 ## Selected projects
 
