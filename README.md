@@ -23,7 +23,3 @@ At Skywalk Global, I develop and deliver software solutions aligned with managem
 | Frontend | Angular, TypeScript, Blazor Server, HTML, CSS |
 | Databases | SQL Server, PostgreSQL, SQLite, Cassandra |
 | Development tools | Git, Visual Studio, VS Code, Swagger, Postman |
-
-## Currently learning
-
-I’m studying Azure fundamentals for AZ-900 and exploring how to design and deploy .NET applications in the cloud.
