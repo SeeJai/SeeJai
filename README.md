@@ -1,51 +1,27 @@
 # Amal Ahammed C J
-### Junior .NET Full Stack Developer | ASP.NET Core | Web API
 
-BTech Computer Science Graduate
+**Software Engineer at Skywalk Global** · Trivandrum, India
 
----
+[Portfolio](https://amalahammedcj.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/amal-ahammed-33a60126)
 
-## Current Focus
+I build web applications with C#, ASP.NET Core and Angular. I’m especially interested in how teams move legacy systems to modern APIs while keeping existing data usable.
 
-- ASP.NET Core Web API
-- C# & Entity Framework Core
-- SQL Server, PostgreSQL & SQLite
-- Angular & Blazor
-- REST APIs & Authentication
-- Clean Architecture & Layered Design
-- Improving DSA & System Design
+At ShellSquare Software, I helped migrate a WCF service to ASP.NET Core Web APIs. Part of my work involved parsing WITSML data and mapping XML to C# models.
 
----
+## Selected projects
 
-## Tech Stack
+- **[PlantStore](https://github.com/SeeJai/PlantStore)** — A full-stack web app for browsing a plant catalogue and managing inventory.
+- **[Outbreak](https://github.com/SeeJai/Outbreak_Zombie_FPS)** — A zombie survival game where I explored first-person gameplay.
 
-**Backend**
-- C#
-- ASP.NET Core
-- Entity Framework Core
-- REST APIs
-- ADO.NET
+## Technologies I use
 
-**Frontend**
-- Angular
-- Blazor Server
-- TypeScript
-- HTML / CSS
+| Area | Technologies |
+| --- | --- |
+| Backend | C#, ASP.NET Core, Entity Framework Core, ADO.NET |
+| Frontend | Angular, TypeScript, Blazor Server, HTML, CSS |
+| Databases | SQL Server, PostgreSQL, SQLite, Cassandra |
+| Development tools | Git, Visual Studio, VS Code, Swagger, Postman |
 
-**Databases**
-- SQL Server
-- PostgreSQL
-- SQLite
-- Cassandra
+## Currently learning
 
-**Tools**
-- Git
-- GitHub
-- Visual Studio
-- VS Code
-- Swagger
-- Postman
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/amal-ahammed-33a60126
+I’m studying Azure fundamentals for AZ-900 and exploring how to design and deploy .NET applications in the cloud.
